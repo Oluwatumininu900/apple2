@@ -1,0 +1,781 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+body{
+    text-align: center;
+    cursor: pointer;
+    /* z-index: -2.2; */
+     min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.wrapper {
+  flex: 1;
+}
+/* Make the full height work */
+html, body {
+  height: 100%;
+  margin: 0;
+   overflow-x: hidden;
+}
+header{
+     position: fixed;
+     width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.7); /* or white */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* for Safari */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  gap: 40px;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  /* border-bottom: 1px solid #ccc; */
+
+}
+.items{
+    display: flex;
+    justify-content: space-evenly;
+    gap:30px;
+    /* border: 2px solid red; */
+}
+
+li{
+    list-style: none;
+    padding:10px;
+    /* border: 2px solid red; */
+    gap:20px;
+    /* display: flex;
+    justify-content: space-between; */
+}
+.nav li{
+      display: flex;
+    justify-content: space-between;
+    padding:40px;
+}
+.items3{
+    margin:0 auto;
+    /* border: 2px solid red; */
+}
+.items2{
+    margin:0 auto;
+    /* border: 2px solid red; */
+}
+i{
+  /* width:20px; */
+  font-size: 15px;
+}
+
+/* Wrapper that stretches vertically */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Let main take up remaining space */
+main {
+  flex: 1;
+}
+
+/* Sections */
+/* .one, .two, .three {
+  padding: 40px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+} */
+.one button{
+     padding:10px;
+    border-radius: 50px;
+    margin-top:10px;
+    width:100px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+    /* margin-bottom: 15px solid red; */
+}
+.one img{
+    width:600px;
+}
+.one{
+     /* padding: 60px 20px 40px; */
+     padding-top:50px;
+      background: #f5f5f7;
+          font-size: 17px;
+    line-height: 1.47059;
+    font-weight: 400;
+    color: #1d1d1f;
+    height: 458px;
+    /* gap:10px; */
+    height: 500px;
+}
+.one h1 {
+  font-size: 48px;
+  font-weight: 600;
+  /* letter-spacing: -0.003em; */
+  /* margin: 0 0 1px; */
+  margin-top:20px;
+}
+
+.one p {
+  font-size: 21px;
+  font-weight: 400;
+  /* letter-spacing: 0.011em; */
+  color: #1d1d1f;
+  margin-bottom: 10px;
+  margin-top:-10px;
+  /* padding-top:30px; */
+}
+
+
+
+.one button:hover {
+  background-color: #005bb5;
+}
+
+.one img {
+  width: 555px;
+  /* margin-bottom: -10px; */
+  margin-top:31px;
+
+
+}
+.two {
+    margin-top:10px;
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(to bottom, #ddedfa, rgb(248, 248, 250));
+  color: #1d1d1f;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+}
+
+.two h1 {
+  font-size: 45px;
+  font-weight: 550;
+  /* letter-spacing: -0.003em; */
+  margin-bottom: 10px;
+  margin-top:-50px;
+}
+
+.two p {
+  font-size: 21px;
+  font-weight: 400;
+  /* letter-spacing: 0.011em; */
+  color: #1d1d1f;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  margin-top: -10px;
+}
+
+.two button {
+   padding:10px;
+    border-radius: 50px;
+    margin-top:-20px;
+    width:100px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+}
+
+.two button:hover {
+  background-color: #005bb5;
+}
+
+.two img {
+  width: 300px;
+  margin-top: 40px;
+}
+.three {
+  padding: 80px 20px;
+  text-align: center;
+ background: linear-gradient(to bottom, #addcee, #f5fbfd);
+
+  color: #fff;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+  margin-top:10px;
+}
+.three p {
+  font-size: 21px;
+  font-weight: 400;
+  /* letter-spacing: 0.011em; */
+  color: #1d1d1f;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.three button {
+   padding:10px;
+    border-radius: 50px;
+    margin-top:10px;
+    width:100px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+}
+
+.three button:hover {
+  background-color: #005bb5;
+}
+
+/* Grid section */
+/* ------------------------
+   PRODUCT GRID SECTION
+------------------------ */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 10px;
+  margin: 0 5px;
+}
+
+/* Desktop (default) */
+.grid-container > div {
+  min-height: 400px; /* flexible height instead of fixed */
+}
+
+.grid1 {
+  background-image: url('promo_ipad__fioegapg12qi_medium.jpg');
+  background-size: 400px;
+  background-position: center;
+}
+.grid1 button{
+    padding:5px;
+    border-radius: 50px;
+    margin-top:25px;
+    width:90px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+}
+.grid1 h2{
+   margin-top: 36px; 
+  font-weight: 600;
+  font-size: 30px;
+}
+.grid2 {
+  background-image: url('promo_macbookpro_announce__gdf98j6tj2ie_medium.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+.grid2 h2{
+  margin-top: 26px;
+  font-weight: 600;
+  font-size: 30px;
+}
+.grid2 button{
+    padding:5px;
+    border-radius: 50px;
+    margin-top:25px;
+    width:90px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+}
+
+.grid3 {
+  background-image: url('promo_ipadpro__ch217v9v7no2_medium.jpg');
+  background-size: 400px;
+  background-position: center;
+  color: white;
+  /* margin-bottom: -10px; */
+  /* padding-bottom:20px; */
+
+}
+.grid3 h2{
+  margin-top: 26px;
+  font-weight: 600;
+  font-size: 30px;
+}
+.grid3 button{
+    padding:5px;
+    border-radius: 50px;
+    margin-top:29px;
+    width:90px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+}
+.grid4 {
+  background-image: url('promo_macstudio_avail__byhwkp0o4gty_medium-1.jpg');
+  background-size: cover;
+  background-position: center;
+  /* margin-bottom: -149px; */
+}
+.grid4 button{
+    padding:5px;
+    border-radius: 50px;
+    margin-top:17px;
+    width:90px;
+    background-color: #0071e3;
+    color: #fff;
+    border:none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    /* letter-spacing: -.022em; */
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+
+}
+.grid4 h2{
+  margin-top: 36px;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+/* Optional: Add overlay and text centering if needed later */
+
+
+/* ------------------------
+   FOOTER SECTION
+------------------------ */
+
+
+/* Footer styles */
+.footer {
+  padding: 20px;
+  /* background-color: #333; */
+  color: white;
+  text-align: center;
+  /* margin-top: 699px; */
+  /* height: auto; */
+  /* max-height: 300px; */
+  height: 300px;
+  /* display: grid; */
+  /* grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); */
+  /* gap: 30px; */
+ background-color: #f5f5f7;
+}
+ 
+     table th, td{
+      padding:5px;
+      font-size: 13px;
+      /* font-weight: 300; */
+     }
+     table, td{
+      font-weight: 500;
+      font-size: 10px;
+      /* color:rgb(230, 223, 223); */
+     }
+     table a{
+      text-decoration: none;
+      color:rgb(83, 80, 80);
+        transition: color 0.3s ease;
+
+     }
+     table a:hover{
+      text-decoration: underline;
+     }
+    table {
+  margin: 0 auto;         /* Centers it horizontally */
+  text-align: left;       /* Aligns content inside cells to the left */
+  width: 80%;             /* Controls the size */
+  border-collapse: collapse;
+  color: #1d1d1f;
+
+}
+
+.end{
+  color:black;
+}
+.end h5 a{
+  color:rgb(104, 104, 253);
+}
+.end h5 {
+  display: flex;
+  margin-left: 50px;
+  gap:5px;
+  color:rgb(83, 80, 80);
+  font-weight: 500;
+  font-size: 13px;
+  /* border-bottom: 1px solid rgb(83, 80, 80); */
+}
+.end hr{
+  width:90%;
+  /* margin-left: auto; */
+  /* margin-left: auto; */
+  margin:20px auto;
+  border:none;
+  background-color: rgb(168, 164, 164);
+  /* width:1px; */
+  height: 0.1px;
+
+}
+
+.finish{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(168, 164, 164);
+  display: flex;
+  margin-left: 50px;
+   font-weight: 500;
+  font-size: 13px;
+
+}
+.finish a{
+  text-decoration: none;
+  color: rgb(83, 80, 80);
+}
+.finish a:hover{
+  text-decoration: underline;
+}
+/* Hide the checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Tablet and below */
+@media (max-width: 1024px) {
+  *{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+
+
+  /* Hide menu by default */
+  .items {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 60px; /* below header */
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked + .hamburger + .items {
+    display: flex;
+  }
+
+  /* Show hamburger icon */
+  .hamburger {
+    display: block;
+  }
+  .one {
+  padding-top: 30px;
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 300;
+  height: auto; /* Let the height adapt instead of fixing it */
+}
+ .one img {
+    width: 400px; 
+  }
+   .one button {
+    padding: 10px;
+    border-radius: 50px;
+    margin-top: 10px;
+    width: 110px; /* slightly wider on tablets */
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+  }
+   .one p {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 8px;
+    margin-top: -8px;
+  }
+    .one img {
+    width: 450px;
+    margin-top: 25px;
+  }
+   .two {
+    padding: 60px 15px; /* slightly reduced padding */
+    margin-top: 8px;    /* small top margin */
+  }
+   .two h1 {
+    font-size: 38px;     /* slightly smaller */
+    margin-top: -30px;   /* less negative space */
+    
+  }
+  
+   .two p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    margin-top: -8px;
+  }
+    .two button {
+    padding: 8px;
+    width: 90px;
+    font-size: 14px;
+    margin-top: -15px;
+  }
+  .two button:hover {
+    background-color: #005bb5; /* same effect, just kept here for completeness */
+  }
+
+  .two img {
+    width: 250px;
+    margin-top: 30px;
+  }
+   .three {
+    padding: 60px 15px;
+    margin-top: 8px;
+  }
+  .three p {
+    font-size: 19px;
+    margin-bottom: 20px;
+  }
+  .three button {
+    padding: 9px;
+    width: 90px;
+    font-size: 15px;
+  }
+   .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid1 h2, .grid2 h2, .grid3 h2 {
+    font-size: 26px;
+  }
+   table {
+    width: 90%; /* give more space */
+  }
+
+  .end h5 {
+    margin-left: 20px; /* reduce left space */
+    font-size: 12px;
+  }
+
+  .finish {
+    flex-direction: column; /* stack items vertically */
+    align-items: flex-start;
+    margin-left: 20px;
+    gap: 10px;
+  }
+}
+  
+
+/* For smaller phones  */
+@media (max-width: 428px) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    * {
+      scroll-behavior: smooth;
+    }
+  }
+
+  /* Mobile menu: still hidden by default */
+  .items {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 60px; /* below header */
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  /* Show when toggled */
+  #menu-toggle:checked + .hamburger + .items {
+    display: flex;
+  }
+
+  /* Hamburger stays visible */
+  .hamburger {
+    display: block;
+  }
+
+  /* .one section adjustments for small phones */
+  .one {
+    padding-top: 20px;
+    font-size: 12px;  /* smaller text for small screens */
+    line-height: 1.2;
+    font-weight: 300;
+    height: auto; /* let it expand naturally */
+    text-align: center; /* center content on small phones */
+  }
+
+  .one img {
+    width: 250px; /* smaller images for small phones */
+  }
+
+  /* Make buttons full width for easy tapping */
+  .one button {
+    width: 80%;
+    max-width: 300px;
+    font-size: 14px;
+  }
+  .one button {
+    padding: 8px; /* slightly smaller for phones */
+    border-radius: 50px;
+    margin-top: 8px;
+    width: 90px; /* more compact for small screens */
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+  }
+   .one p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 6px;
+    margin-top: -6px;
+  }
+  .one img {
+    width: 320px;
+    margin-top: 20px;
+  }
+   .two {
+    padding: 40px 10px; /* much smaller padding */
+    margin-top: 5px;
+  }
+    .two h1 {
+    font-size: 28px;     /* more readable size for small screens */
+    margin-top: -20px;   /* keep spacing balanced */
+  }
+   .two p {
+    font-size: 16px;
+    margin-bottom: 18px;
+    margin-top: -5px;
+  }
+   .two button {
+    padding: 8px;
+    width: 85px;
+    font-size: 13px;
+    margin-top: -10px;
+  }
+  .two button:hover {
+    background-color: #005bb5; /* same hover effect */
+  }
+
+  .two img {
+    width: 200px;
+    margin-top: 20px;
+  }
+  .three {
+    padding: 40px 10px;
+    margin-top: 5px;
+  }
+   .three p {
+    font-size: 17px;
+    margin-bottom: 18px;
+  }
+   .three button {
+    padding: 8px;
+    width: 85px;
+    font-size: 14px;
+  }
+   .grid-container {
+    grid-template-columns: 1fr;
+  }
+   .footer {
+    height: auto; /* let it expand naturally */
+    padding: 15px;
+    text-align: left;
+  }
+
+  table {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  table th, table td {
+    font-size: 11px;
+    padding: 4px;
+  }
+
+  .end h5 {
+    flex-direction: column; /* stack link & text */
+    margin-left: 0;
+    font-size: 11px;
+    gap: 3px;
+  }
+
+  .finish {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0;
+    font-size: 11px;
+    gap: 5px;
+  }
+  
+}
+
